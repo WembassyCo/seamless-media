@@ -1,0 +1,23 @@
+# Ignore build artifacts
+/vendor/
+/node_modules/
+/build/
+/dist/
+
+# OS files
+.DS_Store
+.Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Drupal generated files
+*.css.map
+*.js.map
+
+# Test output
+/phpunit.xml
+/tests/coverage/

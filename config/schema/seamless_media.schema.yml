@@ -1,0 +1,16 @@
+seamless_media.settings:
+  type: config_object
+  label: 'Seamless Media settings'
+  mapping:
+    extension_mapping:
+      type: sequence
+      label: 'Extension to media type mapping'
+      sequence:
+        type: string
+        label: 'Media type machine name'
+    default_destination:
+      type: string
+      label: 'Default upload destination scheme'
+    allow_field_overrides:
+      type: boolean
+      label: 'Allow per-field extension overrides'

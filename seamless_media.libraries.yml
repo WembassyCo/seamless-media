@@ -1,0 +1,26 @@
+widget:
+  version: VERSION
+  css:
+    theme:
+      css/seamless-media-widget.css: {}
+  js:
+    js/seamless-media-widget.js: {}
+  dependencies:
+    - core/drupal
+    - core/drupalSettings
+    - core/jquery
+    - core/once
+    - seamless_media/dropzone
+
+dropzone:
+  remote: https://github.com/dropzone/dropzone
+  version: 5.9.3
+  license:
+    name: MIT
+    url: https://github.com/dropzone/dropzone/blob/main/LICENSE
+    gpl-compatible: true
+  js:
+    /libraries/dropzone/dist/min/dropzone.min.js: { minified: true }
+  css:
+    component:
+      /libraries/dropzone/dist/min/dropzone.min.css: { minified: true }

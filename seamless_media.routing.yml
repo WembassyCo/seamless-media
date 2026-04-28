@@ -1,0 +1,16 @@
+seamless_media.upload:
+  path: '/seamless-media/upload'
+  defaults:
+    _controller: '\Drupal\seamless_media\Controller\SeamlessMediaUploadController::upload'
+  methods: [POST]
+  requirements:
+    _permission: 'upload media via seamless media widget'
+    _csrf_request_header_token: 'X-CSRF-Token'
+
+seamless_media.settings:
+  path: '/admin/config/media/seamless-media'
+  defaults:
+    _form: '\Drupal\seamless_media\Form\SeamlessMediaSettingsForm'
+    _title: 'Seamless Media settings'
+  requirements:
+    _permission: 'administer seamless media settings'

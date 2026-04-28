@@ -1,0 +1,22 @@
+extension_mapping:
+  pdf: document
+  doc: document
+  docx: document
+  txt: document
+  rtf: document
+  jpg: image
+  jpeg: image
+  png: image
+  gif: image
+  webp: image
+  svg: image
+  mp4: video
+  webm: video
+  mov: video
+  avi: video
+  mp3: audio
+  wav: audio
+  ogg: audio
+  aac: audio
+default_destination: 'public://'
+allow_field_overrides: true

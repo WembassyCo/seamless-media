@@ -1,0 +1,6 @@
+seamless_media.settings:
+  title: 'Seamless Media'
+  description: 'Configure file extension to media type mapping and other settings.'
+  parent: system.admin_config_media
+  route_name: seamless_media.settings
+  weight: 100

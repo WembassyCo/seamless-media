@@ -1,0 +1,13 @@
+'use seamless media widget':
+  title: 'Use seamless media widget'
+  description: 'Access the drag-and-drop upload widget on forms.'
+'request seamless media upload':
+  title: 'Request seamless media upload'
+  description: 'POST files to the upload endpoint.'
+'upload media via seamless media widget':
+  title: 'Upload media via seamless media widget'
+  description: 'Upload files and create media entities via the seamless media widget.'
+'administer seamless media settings':
+  title: 'Administer seamless media settings'
+  description: 'Configure extension mapping and module settings.'
+  restrict access: true

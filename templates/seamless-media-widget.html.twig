@@ -1,0 +1,46 @@
+{#
+/**
+ * @file
+ * Default template for the Seamless Media widget.
+ *
+ * Available variables:
+ * - upload_url: The URL for the upload endpoint.
+ * - max_filesize: Maximum upload size in bytes.
+ * - allowed_extensions: Array of allowed extensions.
+ * - max_files: Maximum number of files (NULL for unlimited).
+ * - existing_media: Array of existing media items.
+ * - form_build_id: The form build ID.
+ * - field_name: The field machine name.
+ * - entity_type: The parent entity type.
+ * - bundle: The parent bundle name.
+ */
+#}
+<div class="seamless-media-widget-wrapper" id="seamless-media-{{ field_name|clean_class }}">
+  <div class="seamless-media-dropzone"
+       data-seamless-media="true"
+       aria-label="{{ 'Media upload area'|t }}"
+       role="button"
+       tabindex="0">
+    <div class="seamless-media-dropzone-placeholder">
+      {{ 'Drop files here or click to upload.'|t }}
+    </div>
+  </div>
+
+  {% if existing_media is not empty %}
+  <div class="seamless-media-existing">
+    {% for item in existing_media %}
+    <div class="seamless-media-item" data-media-id="{{ item.mid }}">
+      <div class="seamless-media-item-preview">
+        {{ item.preview|raw }}
+      </div>
+      <span class="seamless-media-item-label">{{ item.label }}</span>
+      <button type="button"
+              class="seamless-media-remove-btn"
+              data-media-id="{{ item.mid }}">
+        {{ 'Remove'|t }}
+      </button>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>

@@ -1,0 +1,40 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for Seamless Media.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function seamless_media_theme(): array {
+  return [
+    'seamless_media_widget' => [
+      'variables' => [
+        'upload_url' => '',
+        'max_filesize' => 0,
+        'allowed_extensions' => [],
+        'max_files' => NULL,
+        'existing_media' => [],
+        'form_build_id' => '',
+        'field_name' => '',
+        'entity_type' => '',
+        'bundle' => '',
+      ],
+      'template' => 'seamless-media-widget',
+    ],
+  ];
+}
+
+/**
+ * Implements hook_cron().
+ *
+ * Cleans up orphaned media entities created via Seamless Media that were
+ * never referenced by any parent entity. Media entities older than 24 hours
+ * that have no usage records are considered orphaned.
+ */
+function seamless_media_cron(): void {
+  // This is a Phase 5 enhancement placeholder.
+  // Future implementation will clean up orphaned media entities.
+}

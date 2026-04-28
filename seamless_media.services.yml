@@ -1,0 +1,7 @@
+services:
+  seamless_media.media_type_detector:
+    class: Drupal\seamless_media\Service\MediaTypeDetector
+    arguments: ['@config.factory', '@entity_type.manager', '@file.mime_type.guesser']
+  seamless_media.media_entity_creator:
+    class: Drupal\seamless_media\Service\MediaEntityCreator
+    arguments: ['@entity_type.manager', '@file.repository', '@logger.factory']

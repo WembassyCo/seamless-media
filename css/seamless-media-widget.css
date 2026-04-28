@@ -1,0 +1,146 @@
+/**
+ * @file
+ * Styles for the Seamless Media widget.
+ */
+
+.seamless-media-widget-wrapper {
+  margin: 0;
+  padding: 0;
+}
+
+/* Dropzone area */
+.seamless-media-dropzone {
+  border: 2px dashed #ccc;
+  border-radius: 4px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.3s, background-color 0.3s;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafafa;
+}
+
+.seamless-media-dropzone:hover,
+.seamless-media-dropzone:focus {
+  border-color: #0074bd;
+  background-color: #f0f8ff;
+}
+
+.seamless-media-dropzone.dropzone-active {
+  /* Dropzone.js adds .dz-drag-hover when dragging over */
+}
+
+.seamless-media-dropzone.dz-drag-hover {
+  border-color: #0074bd;
+  background-color: #e8f4fd;
+}
+
+.seamless-media-dropzone-placeholder {
+  color: #666;
+  font-size: 16px;
+}
+
+/* Existing media items container */
+.seamless-media-existing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Individual media item */
+.seamless-media-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  position: relative;
+  width: 140px;
+}
+
+.seamless-media-item-preview {
+  max-width: 120px;
+  max-height: 100px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.seamless-media-item-preview img {
+  max-width: 100%;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+.seamless-media-item-label {
+  display: block;
+  font-size: 12px;
+  color: #333;
+  text-align: center;
+  word-break: break-word;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Remove button */
+.seamless-media-remove-btn {
+  margin-top: 5px;
+  font-size: 11px;
+  padding: 2px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background: #f9f9f9;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.seamless-media-remove-btn:hover,
+.seamless-media-remove-btn:focus {
+  background: #e8e8e8;
+  border-color: #999;
+}
+
+/* Preview icon fallback for non-image media */
+.seamless-media-preview-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  font-size: 10px;
+  color: #666;
+  overflow: hidden;
+}
+
+/* Dropzone file previews */
+.seamless-media-dropzone .dz-preview {
+  /* Override default Dropzone preview styles if needed */
+}
+
+.seamless-media-dropzone .dz-error-message {
+  color: #a51b00;
+  font-size: 12px;
+}
+
+/* Disabled state */
+.seamless-media-dropzone.dropzone-disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* Accessible focus styles */
+.seamless-media-dropzone:focus {
+  outline: 2px solid #0074bd;
+  outline-offset: 2px;
+}

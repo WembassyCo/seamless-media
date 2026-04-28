@@ -1,0 +1,26 @@
+{
+    "name": "drupal/seamless_media",
+    "type": "drupal-module",
+    "description": "Provides a drag-and-drop field widget for seamless media uploads with automatic media type detection.",
+    "license": "GPL-2.0-or-later",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.0",
+        "drupal/core": "^9 || ^10 || ^11",
+        "drupal/media": "*"
+    },
+    "require-dev": {
+        "drupal/core-dev": "^9 || ^10 || ^11"
+    },
+    "extra": {
+        "drupal": {
+            "version": "1.0.0"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Drupal\\seamless_media\\": "src/"
+        }
+    }
+}

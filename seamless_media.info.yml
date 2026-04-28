@@ -1,0 +1,10 @@
+name: 'Seamless Media'
+type: module
+description: 'Provides a drag-and-drop field widget for seamless media uploads with automatic media type detection.'
+package: Media
+core_version_requirement: ^9 || ^10 || ^11
+dependencies:
+  - drupal:media
+  - drupal:file
+  - drupal:user
+  - drupal:system
